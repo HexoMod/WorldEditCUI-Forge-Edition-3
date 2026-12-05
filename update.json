@@ -1,111 +1,111 @@
 {
   "homepage": "https://www.curseforge.com/minecraft/mc-mods/worldeditcui-forge-edition-3",
   "promos": {
-    "1.16.5-latest"     : "3.0.9",
-    "1.16.5-recomended" : "3.0.9",
-    "1.16.4-latest"     : "3.0.9",
-    "1.16.4-recomended" : "3.0.9",
-    "1.16.3-latest"     : "3.0.9",
-    "1.16.3-recomended" : "3.0.9",
-    "1.16.2-latest"     : "3.0.9",
-    "1.16.2-recomended" : "3.0.9",
-    "1.15.2-latest"     : "3.0.9",
-    "1.15.2-recomended" : "3.0.9",
-    "1.14.4-latest"     : "3.0.9",
-    "1.14.4-recomended" : "3.0.9",
-    "1.13.2-latest"     : "3.0.9",
-    "1.13.2-recomended" : "3.0.9",
-    "1.12.2-latest"     : "3.0.9",
-    "1.12.2-recomended" : "3.0.9",
-    "1.11.2-latest"     : "3.0.9",
-    "1.11.2-recomended" : "3.0.9",
-    "1.10.2-latest"     : "3.0.9",
-    "1.10.2-recomended" : "3.0.9",
-    "1.9.4-latest"      : "3.0.9",
-    "1.9.4-recomended"  : "3.0.9"
+    "1.16.5-latest": "3.0.9",
+    "1.16.5-recommended": "3.0.9",
+    "1.16.4-latest": "3.0.9",
+    "1.16.4-recommended": "3.0.9",
+    "1.16.3-latest": "3.0.9",
+    "1.16.3-recommended": "3.0.9",
+    "1.16.2-latest": "3.0.9",
+    "1.16.2-recommended": "3.0.9",
+    "1.15.2-latest": "3.0.9",
+    "1.15.2-recommended": "3.0.9",
+    "1.14.4-latest": "3.0.9",
+    "1.14.4-recommended": "3.0.9",
+    "1.13.2-latest": "3.0.9",
+    "1.13.2-recommended": "3.0.9",
+    "1.12.2-latest": "3.0.9",
+    "1.12.2-recommended": "3.0.9",
+    "1.11.2-latest": "3.0.9",
+    "1.11.2-recommended": "3.0.9",
+    "1.10.2-latest": "3.0.9",
+    "1.10.2-recommended": "3.0.9",
+    "1.9.4-latest": "3.0.9",
+    "1.9.4-recommended": "3.0.9"
   },
-  "1.16.5" : {
-    "3.0.9" : "Added support to 1.16.5"
+  "1.16.5": {
+    "3.0.9": "Added support to 1.16.5"
   },
-  "1.16.4" : {
-    "3.0.9" : "Framework update",
-    "3.0.8" : "Added support to 1.16.4"
+  "1.16.4": {
+    "3.0.9": "Framework update",
+    "3.0.8": "Added support to 1.16.4"
   },
-  "1.16.3" : {
-    "3.0.9" : "Framework update",
-    "3.0.8" : "Framework update",
-    "3.0.7" : "Added support to 1.16.3"
+  "1.16.3": {
+    "3.0.9": "Framework update",
+    "3.0.8": "Framework update",
+    "3.0.7": "Added support to 1.16.3"
   },
-  "1.16.2" : {
-    "3.0.9" : "Framework update",
-    "3.0.8" : "Framework update",
-    "3.0.7" : "Added support to 1.16.3",
-    "3.0.6" : "Framework update to 1.16.2"
+  "1.16.2": {
+    "3.0.9": "Framework update",
+    "3.0.8": "Framework update",
+    "3.0.7": "Added support to 1.16.3",
+    "3.0.6": "Framework update to 1.16.2"
   },
-  "1.15.2" : {
-    "3.0.9" : "Framework update",
-    "3.0.8" : "Framework update",
-    "3.0.7" : "Framework update",
-    "3.0.6" : "Framework update",
-    "3.0.5" : "Added Chinese translation from noptia + bug fix",
-    "3.0.4" : "Added GriefDefender multi selections support",
-    "3.0.3" : "Bug fix in config screen + Russian translation from luber_pasaya",
-    "3.0.2" : "bug fix",
-    "3.0.0" : "First release for 1.15.2"
+  "1.15.2": {
+    "3.0.9": "Framework update",
+    "3.0.8": "Framework update",
+    "3.0.7": "Framework update",
+    "3.0.6": "Framework update",
+    "3.0.5": "Added Chinese translation from noptia + bug fix",
+    "3.0.4": "Added GriefDefender multi selections support",
+    "3.0.3": "Bug fix in config screen + Russian translation from luber_pasaya",
+    "3.0.2": "bug fix",
+    "3.0.0": "First release for 1.15.2"
   },
-  "1.14.4" : {
-    "3.0.9" : "Framework update",
-    "3.0.8" : "Framework update",
-    "3.0.7" : "Framework update",
-    "3.0.6" : "Framework update",
-    "3.0.5" : "Added Chinese translation from noptia + bug fix",
-    "3.0.4" : "Added GriefDefender multi selections support",
-    "3.0.3" : "Bug fix in config screen + Russian translation from luber_pasaya",
-    "3.0.2" : "bug fix",
-    "3.0.0" : "First release for 1.14.4"
+  "1.14.4": {
+    "3.0.9": "Framework update",
+    "3.0.8": "Framework update",
+    "3.0.7": "Framework update",
+    "3.0.6": "Framework update",
+    "3.0.5": "Added Chinese translation from noptia + bug fix",
+    "3.0.4": "Added GriefDefender multi selections support",
+    "3.0.3": "Bug fix in config screen + Russian translation from luber_pasaya",
+    "3.0.2": "bug fix",
+    "3.0.0": "First release for 1.14.4"
   },
-  "1.12.2" : {
-    "3.0.9" : "Framework update",
-    "3.0.8" : "Framework update",
-    "3.0.7" : "Framework update",
-    "3.0.6" : "Framework update",
-    "3.0.5" : "Added Chinese translation from noptia + bug fix",
-    "3.0.4" : "Added GriefDefender multi selections support",
-    "3.0.3" : "Bug fix in config screen + Russian translation from luber_pasaya",
-    "3.0.2" : "bug fix",
-    "3.0.0" : "First release for 1.12.2"
+  "1.12.2": {
+    "3.0.9": "Framework update",
+    "3.0.8": "Framework update",
+    "3.0.7": "Framework update",
+    "3.0.6": "Framework update",
+    "3.0.5": "Added Chinese translation from noptia + bug fix",
+    "3.0.4": "Added GriefDefender multi selections support",
+    "3.0.3": "Bug fix in config screen + Russian translation from luber_pasaya",
+    "3.0.2": "bug fix",
+    "3.0.0": "First release for 1.12.2"
   },
-  "1.11.2" : {
-    "3.0.9" : "Framework update",
-    "3.0.8" : "Framework update",
-    "3.0.7" : "Framework update",
-    "3.0.6" : "Framework update",
-    "3.0.5" : "Added Chinese translation from noptia + bug fix",
-    "3.0.4" : "Added GriefDefender multi selections support",
-    "3.0.3" : "Bug fix in config screen + Russian translation from luber_pasaya",
-    "3.0.2" : "bug fix",
-    "3.0.0" : "First release for 1.11.2"
+  "1.11.2": {
+    "3.0.9": "Framework update",
+    "3.0.8": "Framework update",
+    "3.0.7": "Framework update",
+    "3.0.6": "Framework update",
+    "3.0.5": "Added Chinese translation from noptia + bug fix",
+    "3.0.4": "Added GriefDefender multi selections support",
+    "3.0.3": "Bug fix in config screen + Russian translation from luber_pasaya",
+    "3.0.2": "bug fix",
+    "3.0.0": "First release for 1.11.2"
   },
-  "1.10.2" : {
-    "3.0.9" : "Framework update",
-    "3.0.8" : "Framework update",
-    "3.0.7" : "Framework update",
-    "3.0.6" : "Framework update",
-    "3.0.5" : "Added Chinese translation from noptia + bug fix",
-    "3.0.4" : "Added GriefDefender multi selections support",
-    "3.0.3" : "Bug fix in config screen + Russian translation from luber_pasaya",
-    "3.0.2" : "bug fix",
-    "3.0.0" : "First release for 1.10.2"
+  "1.10.2": {
+    "3.0.9": "Framework update",
+    "3.0.8": "Framework update",
+    "3.0.7": "Framework update",
+    "3.0.6": "Framework update",
+    "3.0.5": "Added Chinese translation from noptia + bug fix",
+    "3.0.4": "Added GriefDefender multi selections support",
+    "3.0.3": "Bug fix in config screen + Russian translation from luber_pasaya",
+    "3.0.2": "bug fix",
+    "3.0.0": "First release for 1.10.2"
   },
-  "1.9.4" : {
-    "3.0.9" : "Framework update",
-    "3.0.8" : "Framework update",
-    "3.0.7" : "Framework update",
-    "3.0.6" : "Framework update",
-    "3.0.5" : "Added Chinese translation from noptia + bug fix",
-    "3.0.4" : "Added GriefDefender multi selections support",
-    "3.0.3" : "Bug fix in config screen + Russian translation from luber_pasaya",
-    "3.0.2" : "bug fix",
-    "3.0.0" : "First release for 1.9.4"
+  "1.9.4": {
+    "3.0.9": "Framework update",
+    "3.0.8": "Framework update",
+    "3.0.7": "Framework update",
+    "3.0.6": "Framework update",
+    "3.0.5": "Added Chinese translation from noptia + bug fix",
+    "3.0.4": "Added GriefDefender multi selections support",
+    "3.0.3": "Bug fix in config screen + Russian translation from luber_pasaya",
+    "3.0.2": "bug fix",
+    "3.0.0": "First release for 1.9.4"
   }
 }
