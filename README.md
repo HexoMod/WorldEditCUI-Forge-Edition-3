@@ -1,59 +1,73 @@
+![WorldEditCUI Forge Edition 3](https://github.com/HexoMod/WorldEditCUI-Forge-Edition-3/raw/master/img/wecui_banner.png)
 
-</br>![header](https://github.com/HexoMod/WorldEditCUI-Forge-Edition-3/raw/master/img/wecui_banner.png "")
+This mod is a client-side interface for [WorldEdit](https://www.curseforge.com/minecraft/mc-mods/worldedit): it shows your selected region in-game, in real time. You work faster and more accurately with your selection, especially with polygon, convex hull and cylinder selections.
 
+**Version 4** is a full rewrite for **Fabric, Quilt, NeoForge and Forge**, Minecraft **1.21.1 to 26.3**. It works on any server running WorldEdit (Bukkit / Paper / Spigot plugin or server-side mod), with nothing else to install on the server.
 
-</br>This mod provides a client-side user interface for the [WorldEdit](https://www.curseforge.com/minecraft/mc-mods/worldedit) allowing you to see your selected region in-game in real-time. It allows you to work more quickly and accurately with your [WorldEdit](https://www.curseforge.com/minecraft/mc-mods/worldedit) selection and is especially useful when working with Polygon, Convex Hull and Cylinder selections.
+**Note:** this mod is not [WorldEdit](https://www.curseforge.com/minecraft/mc-mods/worldedit) and does not include it. WorldEdit must be installed on the server, or in your game for single player.
 
-**Version 4** is a full rewrite for **Fabric, Quilt, NeoForge and Forge**, Minecraft **1.21.1 to 26.3**. It works on any server running WorldEdit (Bukkit/Paper/Spigot plugin or server-side mod): nothing else to install on the server.
+![WorldEdit selection](https://github.com/HexoMod/WorldEditCUI-Forge-Edition-3/raw/master/img/wecui_screenshot_00.png)
 
-**! ATTENTION !** : [WorldEditCUI Forge Edition 3](https://www.curseforge.com/minecraft/mc-mods/worldeditcui-forge-edition-3) has no relation with [WorldEdit](https://www.curseforge.com/minecraft/mc-mods/worldedit) and does not include [WorldEdit](https://www.curseforge.com/minecraft/mc-mods/worldedit)
+![Features](https://github.com/HexoMod/WorldEditCUI-Forge-Edition-3/raw/master/img/wecui_features.png)
 
-
-</br>![features](https://github.com/HexoMod/WorldEditCUI-Forge-Edition-3/raw/master/img/wecui_features.png "")
-</br>Display your [WorldEdit](https://www.curseforge.com/minecraft/mc-mods/worldedit) and [GriefDefender](https://www.spigotmc.org/resources/griefdefender.68900/) selection instantly in-game
-
-
-</br>![newfeatures](https://github.com/HexoMod/WorldEditCUI-Forge-Edition-3/raw/master/img/wecui_new_features.png "")
 - All WorldEdit selection types: cuboid, cylinder, ellipsoid, polygon and convex polyhedron
-- Block-accurate rendering: cylinders, ellipsoids and polygons are outlined block by block, exactly as WorldEdit will affect them (smooth curves one click away)
+- Block-accurate rendering: cylinders, ellipsoids and polygons are outlined block by block, exactly as WorldEdit will affect them (smooth curves are available as an option)
 - Parts hidden by terrain stay visible, dimmed
-- Every single color, line width and fill can be customized from the options screen
-- Update check: a toast and a chat message tell you when a new version is available
+- [GriefDefender](https://www.spigotmc.org/resources/griefdefender.68900/) claims are displayed too
+- Every color, line width and fill can be changed from the options screen
+- A small notification tells you when a new version is available
 
+![Extras](https://github.com/HexoMod/WorldEditCUI-Forge-Edition-3/raw/master/img/wecui_extras.png)
 
-</br>![screenshot](https://github.com/HexoMod/WorldEditCUI-Forge-Edition-3/raw/master/img/wecui_screenshots.png "")
-## [WorldEdit](https://www.curseforge.com/minecraft/mc-mods/worldedit) selections:
-</br>![](https://github.com/HexoMod/WorldEditCUI-Forge-Edition-3/raw/master/img/wecui_screenshot_00.png "")
-</br>![](https://github.com/HexoMod/WorldEditCUI-Forge-Edition-3/raw/master/img/wecui_screenshot_01.png "")
-</br>![](https://github.com/HexoMod/WorldEditCUI-Forge-Edition-3/raw/master/img/wecui_screenshot_02.png "")
-</br>![](https://github.com/HexoMod/WorldEditCUI-Forge-Edition-3/raw/master/img/wecui_screenshot_03.png "")
-</br>![](https://github.com/HexoMod/WorldEditCUI-Forge-Edition-3/raw/master/img/wecui_screenshot_04.png "")
-</br>![](https://github.com/HexoMod/WorldEditCUI-Forge-Edition-3/raw/master/img/wecui_screenshot_05.png "")
-## [GriefDefender](https://www.spigotmc.org/resources/griefdefender.68900/) selections:
-</br>![](https://github.com/HexoMod/WorldEditCUI-Forge-Edition-3/raw/master/img/wecui_screenshot_06.png "")
-</br>![](https://github.com/HexoMod/WorldEditCUI-Forge-Edition-3/raw/master/img/wecui_screenshot_07.png "")
+- Chunk borders (**F4**): like F3 + G, with your own colors
+- Distance meter (**K**): distance to the block you are looking at, or its coordinates
+- `/wecuim` client commands: toggle, clear, chunk, distance, color
 
+![Screenshots](https://github.com/HexoMod/WorldEditCUI-Forge-Edition-3/raw/master/img/wecui_screenshots.png)
 
-</br>![install](https://github.com/HexoMod/WorldEditCUI-Forge-Edition-3/raw/master/img/wecui_how_to_install.png "")
-</br>To install the mod:
-</br>Download the latest version of [WorldEditCUI Forge Edition 3](https://www.curseforge.com/minecraft/mc-mods/worldeditcui-forge-edition-3/files) for your Minecraft version and loader, and copy it to your mods folder.
-- **Fabric / Quilt**: [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api) is required
-- **NeoForge / Forge**: no dependency
-- Client side only: do not install it on the server
+### WorldEdit selections
 
+![](https://github.com/HexoMod/WorldEditCUI-Forge-Edition-3/raw/master/img/wecui_screenshot_01.png)
+![](https://github.com/HexoMod/WorldEditCUI-Forge-Edition-3/raw/master/img/wecui_screenshot_02.png)
+![](https://github.com/HexoMod/WorldEditCUI-Forge-Edition-3/raw/master/img/wecui_screenshot_03.png)
+![](https://github.com/HexoMod/WorldEditCUI-Forge-Edition-3/raw/master/img/wecui_screenshot_04.png)
 
-</br>![howto](https://github.com/HexoMod/WorldEditCUI-Forge-Edition-3/raw/master/img/wecui_how_to_use.png "")
-</br>To use **WorldEditCUI Forge Edition 3**, simply make a selection on a server using WorldEdit, your selection will be instantly displayed on the screen. To clear your current selection issue the command **//sel**
+### GriefDefender claims
 
+![](https://github.com/HexoMod/WorldEditCUI-Forge-Edition-3/raw/master/img/wecui_screenshot_06.png)
+![](https://github.com/HexoMod/WorldEditCUI-Forge-Edition-3/raw/master/img/wecui_screenshot_07.png)
 
-</br>![extras](https://github.com/HexoMod/WorldEditCUI-Forge-Edition-3/raw/master/img/wecui_extras.png "")
-</br>**WorldEditCUI Forge Edition 3** include :
-- Chunk renderer (**F4**): like the F3+G chunk borders, but you can fully customize any colors
-- Distance measurer (**K**): distance to the targeted block, or its coordinates
-- `/wecuim` client commands (toggle, clear, chunk, distance, color)
+![How to install](https://github.com/HexoMod/WorldEditCUI-Forge-Edition-3/raw/master/img/wecui_how_to_install.png)
 
+| | |
+|---|---|
+| **Minecraft** | 1.21.1 to 26.3 (except 1.21.9) |
+| **Loaders** | Fabric, Quilt, NeoForge, Forge |
+| **Dependencies** | [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api) on Fabric / Quilt, none on NeoForge / Forge |
+| **Side** | Client only, do not install it on the server |
 
-## Donate
-If you feel the need to donate to this mod, then simply click the button below :
-</br>[![](https://www.paypalobjects.com/en_GB/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=EAFMF2Q28BBXA)
-</br>Of course, you'll be added as a donator.
+Download the [file](https://www.curseforge.com/minecraft/mc-mods/worldeditcui-forge-edition-3/files) for your Minecraft version and loader and put it in your `mods` folder.
+
+![How to use](https://github.com/HexoMod/WorldEditCUI-Forge-Edition-3/raw/master/img/wecui_how_to_use.png)
+
+Make a selection with WorldEdit and it is displayed right away. To clear it, use **`//sel`**.
+
+| Key / command | Action |
+|---|---|
+| **F4** | Show / hide chunk borders |
+| **K** | Show / hide the distance meter |
+| *(no default key)* | Options screen, show / hide or clear the selection: bind them in *Options > Controls* |
+| `/wecuim toggle` / `clear` | Show / hide or clear the selection |
+| `/wecuim color reset` | Restore the default colors |
+
+## Other mods by HexoMod
+
+- [Chest Locator](https://www.curseforge.com/minecraft/mc-mods/chest-locator): highlights chests, barrels and shulker boxes
+- [Spawner Locator](https://www.curseforge.com/minecraft/mc-mods/spawner-locator): highlights spawners and trial spawners
+- [Mob Locator](https://www.curseforge.com/minecraft/mc-mods/mobs-locator): highlights mobs through walls
+
+![Donate](https://github.com/HexoMod/WorldEditCUI-Forge-Edition-3/raw/master/img/wecui_donate.png)
+
+If you would like to support the mod, you can make a donation with the button below. Donators are added to the donators list.
+
+[![Donate with PayPal](https://www.paypalobjects.com/en_GB/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=EAFMF2Q28BBXA)
