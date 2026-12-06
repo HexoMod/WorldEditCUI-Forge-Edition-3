@@ -1,38 +1,38 @@
 {
   "homepage": "https://www.curseforge.com/minecraft/mc-mods/worldeditcui-forge-edition-3",
   "promos": {
-    "26.3-latest": "4.1.0",
-    "26.3-recommended": "4.1.0",
-    "26.2-latest": "4.1.0",
-    "26.2-recommended": "4.1.0",
-    "26.1.2-latest": "4.1.0",
-    "26.1.2-recommended": "4.1.0",
-    "26.1.1-latest": "4.1.0",
-    "26.1.1-recommended": "4.1.0",
-    "26.1-latest": "4.1.0",
-    "26.1-recommended": "4.1.0",
-    "1.21.11-latest": "4.1.0",
-    "1.21.11-recommended": "4.1.0",
-    "1.21.10-latest": "4.1.0",
-    "1.21.10-recommended": "4.1.0",
-    "1.21.8-latest": "4.1.0",
-    "1.21.8-recommended": "4.1.0",
-    "1.21.7-latest": "4.1.0",
-    "1.21.7-recommended": "4.1.0",
-    "1.21.6-latest": "4.1.0",
-    "1.21.6-recommended": "4.1.0",
-    "1.21.5-latest": "4.1.0",
-    "1.21.5-recommended": "4.1.0",
-    "1.21.4-latest": "4.1.0",
-    "1.21.4-recommended": "4.1.0",
-    "1.21.3-latest": "4.1.0",
-    "1.21.3-recommended": "4.1.0",
-    "1.21.2-latest": "4.1.0",
-    "1.21.2-recommended": "4.1.0",
-    "1.21.1-latest": "4.1.0",
-    "1.21.1-recommended": "4.1.0",
-    "1.21-latest": "4.1.0",
-    "1.21-recommended": "4.1.0",
+    "26.3-latest": "4.1.1",
+    "26.3-recommended": "4.1.1",
+    "26.2-latest": "4.1.1",
+    "26.2-recommended": "4.1.1",
+    "26.1.2-latest": "4.1.1",
+    "26.1.2-recommended": "4.1.1",
+    "26.1.1-latest": "4.1.1",
+    "26.1.1-recommended": "4.1.1",
+    "26.1-latest": "4.1.1",
+    "26.1-recommended": "4.1.1",
+    "1.21.11-latest": "4.1.1",
+    "1.21.11-recommended": "4.1.1",
+    "1.21.10-latest": "4.1.1",
+    "1.21.10-recommended": "4.1.1",
+    "1.21.8-latest": "4.1.1",
+    "1.21.8-recommended": "4.1.1",
+    "1.21.7-latest": "4.1.1",
+    "1.21.7-recommended": "4.1.1",
+    "1.21.6-latest": "4.1.1",
+    "1.21.6-recommended": "4.1.1",
+    "1.21.5-latest": "4.1.1",
+    "1.21.5-recommended": "4.1.1",
+    "1.21.4-latest": "4.1.1",
+    "1.21.4-recommended": "4.1.1",
+    "1.21.3-latest": "4.1.1",
+    "1.21.3-recommended": "4.1.1",
+    "1.21.2-latest": "4.1.1",
+    "1.21.2-recommended": "4.1.1",
+    "1.21.1-latest": "4.1.1",
+    "1.21.1-recommended": "4.1.1",
+    "1.21-latest": "4.1.1",
+    "1.21-recommended": "4.1.1",
     "1.16.5-latest": "3.0.9",
     "1.16.5-recommended": "3.0.9",
     "1.16.4-latest": "3.0.9",
@@ -57,66 +57,82 @@
     "1.9.4-recommended": "3.0.9"
   },
   "26.3": {
+    "4.1.1": "New options screens",
     "4.1.0": "New options screens",
     "4.0.0": "Full rewrite"
   },
   "26.2": {
+    "4.1.1": "New options screens",
     "4.1.0": "New options screens",
     "4.0.0": "Full rewrite"
   },
   "26.1.2": {
+    "4.1.1": "New options screens",
     "4.1.0": "New options screens",
     "4.0.0": "Full rewrite"
   },
   "26.1.1": {
+    "4.1.1": "New options screens",
     "4.1.0": "New options screens",
     "4.0.0": "Full rewrite"
   },
   "26.1": {
+    "4.1.1": "New options screens",
     "4.1.0": "New options screens",
     "4.0.0": "Full rewrite"
   },
   "1.21.11": {
+    "4.1.1": "New options screens",
     "4.1.0": "New options screens",
     "4.0.0": "Full rewrite"
   },
   "1.21.10": {
+    "4.1.1": "New options screens",
     "4.1.0": "New options screens",
     "4.0.0": "Full rewrite"
   },
   "1.21.8": {
+    "4.1.1": "New options screens",
     "4.1.0": "New options screens",
     "4.0.0": "Full rewrite"
   },
   "1.21.7": {
+    "4.1.1": "New options screens",
     "4.1.0": "New options screens",
     "4.0.0": "Full rewrite"
   },
   "1.21.6": {
+    "4.1.1": "New options screens",
     "4.1.0": "New options screens",
     "4.0.0": "Full rewrite"
   },
   "1.21.5": {
+    "4.1.1": "New options screens",
     "4.1.0": "New options screens",
     "4.0.0": "Full rewrite"
   },
   "1.21.4": {
+    "4.1.1": "New options screens",
     "4.1.0": "New options screens",
     "4.0.0": "Full rewrite"
   },
   "1.21.3": {
+    "4.1.1": "New options screens",
     "4.1.0": "New options screens",
     "4.0.0": "Full rewrite"
   },
   "1.21.2": {
+    "4.1.1": "New options screens",
     "4.1.0": "New options screens",
     "4.0.0": "Full rewrite"
   },
   "1.21.1": {
+    "4.1.1": "New options screens",
     "4.1.0": "New options screens",
     "4.0.0": "Full rewrite"
   },
   "1.21": {
+    "4.1.1": "New options screens",
     "4.1.0": "New options screens",
     "4.0.0": "Full rewrite"
   },
